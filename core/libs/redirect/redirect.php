@@ -57,7 +57,7 @@ class Redirect
      * 
      * @return void
      */
-    public static function toAction($action, $seconds = 0, $statusCode = 302)
+    public static function toAction($action = '', $seconds = 0, $statusCode = 302)
     {
         self::to(Router::get('controller_path') . "/$action", $seconds, $statusCode);
     }
